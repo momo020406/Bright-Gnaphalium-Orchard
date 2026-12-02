@@ -1,6 +1,6 @@
 {
   "project": "明亮木鱉果園",
-  "updated_at": "2026-12-02 22:32:28",
+  "updated_at": "2026-12-02 22:33:27",
   "timezone": "Asia/Taipei",
   "location": "彰化縣溪湖鎮",
   "weather_source": "中央氣象署 CWA",
@@ -31,7 +31,7 @@
   },
   "stations": [
     {
-      "time": "2026-12-02 22:31:51",
+      "time": "2026-12-02 22:33:16",
       "station_id": "第一站",
       "source_channel_id": "3233666",
       "soil_temp": 19.4,
@@ -62,13 +62,13 @@
       "weather_api_error_time": null
     },
     {
-      "time": "2026-12-02 22:31:35",
+      "time": "2026-12-02 22:33:17",
       "station_id": "第二站",
       "source_channel_id": "3344832",
-      "soil_temp": 20.2,
-      "soil_moistureair": 29.0,
-      "ec": 616.0,
-      "ph": 7.1,
+      "soil_temp": 20.1,
+      "soil_moistureair": 28.9,
+      "ec": 620.0,
+      "ph": 7.0,
       "nitrogen": 19.0,
       "phosphorus": 24.0,
       "potassium": 62.0,
