@@ -1,13 +1,13 @@
 {
   "project": "明亮木鱉果園",
-  "updated_at": "2026-12-02 15:01:34",
+  "updated_at": "2026-12-02 15:02:32",
   "timezone": "Asia/Taipei",
   "location": "彰化縣溪湖鎮",
   "weather_source": "中央氣象署 CWA",
   "weather_station_id": "C0G660",
   "weather_api_status": "失敗",
-  "weather_api_error": "ConnectTimeout: HTTPSConnectionPool(host='opendata.cwa.gov.tw', port=443): Max retries exceeded with url: /api/v1/rest/datastore/O-A0001-001?Authorization=CWA-4A8A0D9D-95EA-4DA0-A62C-2DC7A8909F06&StationId=C0G660&format=JSON (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x0000020859FCA0D0>, 'Connection to opendata.cwa.gov.tw timed out. (connect timeout=10)'))",
-  "weather_api_error_time": "2026-12-02 15:01:22",
+  "weather_api_error": "ConnectTimeout: HTTPSConnectionPool(host='opendata.cwa.gov.tw', port=443): Max retries exceeded with url: /api/v1/rest/datastore/O-A0001-001?Authorization=CWA-4A8A0D9D-95EA-4DA0-A62C-2DC7A8909F06&StationId=C0G660&format=JSON (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x0000020859FCB750>, 'Connection to opendata.cwa.gov.tw timed out. (connect timeout=10)'))",
+  "weather_api_error_time": "2026-12-02 15:02:22",
   "weather": {
     "weather_text": "資料讀取異常",
     "rainfall": null,
@@ -26,16 +26,16 @@
     "weather_town": "溪湖鎮",
     "weather_obs_time": null,
     "weather_api_status": "失敗",
-    "weather_api_error": "ConnectTimeout: HTTPSConnectionPool(host='opendata.cwa.gov.tw', port=443): Max retries exceeded with url: /api/v1/rest/datastore/O-A0001-001?Authorization=CWA-4A8A0D9D-95EA-4DA0-A62C-2DC7A8909F06&StationId=C0G660&format=JSON (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x0000020859FCA0D0>, 'Connection to opendata.cwa.gov.tw timed out. (connect timeout=10)'))",
-    "weather_api_error_time": "2026-12-02 15:01:22"
+    "weather_api_error": "ConnectTimeout: HTTPSConnectionPool(host='opendata.cwa.gov.tw', port=443): Max retries exceeded with url: /api/v1/rest/datastore/O-A0001-001?Authorization=CWA-4A8A0D9D-95EA-4DA0-A62C-2DC7A8909F06&StationId=C0G660&format=JSON (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x0000020859FCB750>, 'Connection to opendata.cwa.gov.tw timed out. (connect timeout=10)'))",
+    "weather_api_error_time": "2026-12-02 15:02:22"
   },
   "stations": [
     {
-      "time": "2026-12-02 15:01:04",
+      "time": "2026-12-02 15:02:21",
       "station_id": "第一站",
       "source_channel_id": "3233666",
-      "soil_temp": 31.9,
-      "soil_moistureair": 13.6,
+      "soil_temp": 32.1,
+      "soil_moistureair": 13.7,
       "ec": 197.0,
       "ph": 6.9,
       "nitrogen": 13.0,
@@ -58,20 +58,20 @@
       "weather_town": "溪湖鎮",
       "weather_obs_time": null,
       "weather_api_status": "失敗",
-      "weather_api_error": "ConnectTimeout: HTTPSConnectionPool(host='opendata.cwa.gov.tw', port=443): Max retries exceeded with url: /api/v1/rest/datastore/O-A0001-001?Authorization=CWA-4A8A0D9D-95EA-4DA0-A62C-2DC7A8909F06&StationId=C0G660&format=JSON (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x0000020859FCA0D0>, 'Connection to opendata.cwa.gov.tw timed out. (connect timeout=10)'))",
-      "weather_api_error_time": "2026-12-02 15:01:22"
+      "weather_api_error": "ConnectTimeout: HTTPSConnectionPool(host='opendata.cwa.gov.tw', port=443): Max retries exceeded with url: /api/v1/rest/datastore/O-A0001-001?Authorization=CWA-4A8A0D9D-95EA-4DA0-A62C-2DC7A8909F06&StationId=C0G660&format=JSON (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x0000020859FCB750>, 'Connection to opendata.cwa.gov.tw timed out. (connect timeout=10)'))",
+      "weather_api_error_time": "2026-12-02 15:02:22"
     },
     {
-      "time": "2026-12-02 15:01:14",
+      "time": "2026-12-02 15:01:55",
       "station_id": "第二站",
       "source_channel_id": "3344832",
       "soil_temp": 25.6,
-      "soil_moistureair": 29.0,
-      "ec": 664.0,
-      "ph": 7.0,
+      "soil_moistureair": 29.1,
+      "ec": 658.0,
+      "ph": 7.1,
       "nitrogen": 20.0,
-      "phosphorus": 26.0,
-      "potassium": 65.0,
+      "phosphorus": 25.0,
+      "potassium": 64.0,
       "weather_text": "資料讀取異常",
       "rainfall": null,
       "wind_speed": null,
@@ -89,8 +89,8 @@
       "weather_town": "溪湖鎮",
       "weather_obs_time": null,
       "weather_api_status": "失敗",
-      "weather_api_error": "ConnectTimeout: HTTPSConnectionPool(host='opendata.cwa.gov.tw', port=443): Max retries exceeded with url: /api/v1/rest/datastore/O-A0001-001?Authorization=CWA-4A8A0D9D-95EA-4DA0-A62C-2DC7A8909F06&StationId=C0G660&format=JSON (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x0000020859FCA0D0>, 'Connection to opendata.cwa.gov.tw timed out. (connect timeout=10)'))",
-      "weather_api_error_time": "2026-12-02 15:01:22"
+      "weather_api_error": "ConnectTimeout: HTTPSConnectionPool(host='opendata.cwa.gov.tw', port=443): Max retries exceeded with url: /api/v1/rest/datastore/O-A0001-001?Authorization=CWA-4A8A0D9D-95EA-4DA0-A62C-2DC7A8909F06&StationId=C0G660&format=JSON (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x0000020859FCB750>, 'Connection to opendata.cwa.gov.tw timed out. (connect timeout=10)'))",
+      "weather_api_error_time": "2026-12-02 15:02:22"
     }
   ]
 }
