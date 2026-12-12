@@ -1,13 +1,13 @@
 {
   "project": "明亮木鱉果園",
-  "updated_at": "2026-12-13 05:13:53",
+  "updated_at": "2026-12-13 05:14:50",
   "timezone": "Asia/Taipei",
   "location": "彰化縣溪湖鎮",
   "weather_source": "中央氣象署 CWA",
   "weather_station_id": "C0G660",
   "weather_api_status": "異常",
   "weather_api_error": "CWA Weather 欄位回傳 -99、空值或無法判讀",
-  "weather_api_error_time": "2026-12-13 05:13:26",
+  "weather_api_error_time": "2026-12-13 05:14:26",
   "weather": {
     "weather_text": "資料讀取異常",
     "rainfall": 0.0,
@@ -27,20 +27,20 @@
     "weather_obs_time": "2026-12-13 05:00:00",
     "weather_api_status": "異常",
     "weather_api_error": "CWA Weather 欄位回傳 -99、空值或無法判讀",
-    "weather_api_error_time": "2026-12-13 05:13:26"
+    "weather_api_error_time": "2026-12-13 05:14:26"
   },
   "stations": [
     {
-      "time": "2026-12-13 05:13:13",
+      "time": "2026-12-13 05:13:57",
       "station_id": "第一站",
       "source_channel_id": "3233666",
       "soil_temp": 20.9,
       "soil_moistureair": 22.9,
-      "ec": 516.0,
-      "ph": 7.2,
-      "nitrogen": 17.0,
-      "phosphorus": 23.0,
-      "potassium": 59.0,
+      "ec": 520.0,
+      "ph": 6.9,
+      "nitrogen": 18.0,
+      "phosphorus": 24.0,
+      "potassium": 60.0,
       "weather_text": "資料讀取異常",
       "rainfall": 0.0,
       "wind_speed": 0.0,
@@ -59,16 +59,16 @@
       "weather_obs_time": "2026-12-13 05:00:00",
       "weather_api_status": "異常",
       "weather_api_error": "CWA Weather 欄位回傳 -99、空值或無法判讀",
-      "weather_api_error_time": "2026-12-13 05:13:26"
+      "weather_api_error_time": "2026-12-13 05:14:26"
     },
     {
-      "time": "2026-12-13 05:13:13",
+      "time": "2026-12-13 05:13:50",
       "station_id": "第二站",
       "source_channel_id": "3344832",
       "soil_temp": 21.5,
       "soil_moistureair": 28.9,
-      "ec": 640.0,
-      "ph": 7.3,
+      "ec": 641.0,
+      "ph": 7.1,
       "nitrogen": 19.0,
       "phosphorus": 24.0,
       "potassium": 62.0,
@@ -90,7 +90,7 @@
       "weather_obs_time": "2026-12-13 05:00:00",
       "weather_api_status": "異常",
       "weather_api_error": "CWA Weather 欄位回傳 -99、空值或無法判讀",
-      "weather_api_error_time": "2026-12-13 05:13:26"
+      "weather_api_error_time": "2026-12-13 05:14:26"
     }
   ]
 }
